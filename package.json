@@ -5,11 +5,7 @@
   "packageManager": "pnpm@12.29.0",
   "dependencies": {
     "@mermaid-js/mermaid-cli": "^12.2.0",
-    "@prettier/plugin-php": "^0.26.0",
-    "markdownlint-cli2": "^0.24.2",
-    "pnpm": "^12.29.0",
-    "prettier": "3.10.3",
-    "prettier-plugin-toml": "^4.1.0"
+    "pnpm": "^12.29.0"
   },
   "scripts": {
     "preinstall": "npx only-allow pnpm"
